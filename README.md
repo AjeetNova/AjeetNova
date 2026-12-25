@@ -1,16 +1,7 @@
 <div align="center">
 
 <!-- Replace the accent colors below to personalize the banner. -->
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://capsule-render.vercel.app/api?type=rect&height=230&color=0:080B16,50:14264F,100:35205D&text=AjeetNova&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=WEB%20%2F%20CODE%20%2F%20AI&descAlignY=62&descSize=17&animation=fadeIn" alt="AjeetNova — Web, Code, AI banner" width="100%" />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,50:111B3A,100:30205D&text=Ajeet%20Vishwakarma&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=Curious%20mind.%20Code%20in%20progress.&descAlignY=62&descSize=17&animation=fadeIn" alt="Ajeet Vishwakarma — Curious mind. Code in progress." width="100%" />
-    </td>
-  </tr>
-</table>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,50:111B3A,100:30205D&text=Ajeet%20Vishwakarma&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=Curious%20mind.%20Code%20in%20progress.&descAlignY=62&descSize=17&animation=fadeIn" alt="Ajeet Vishwakarma — Curious mind. Code in progress." width="100%" />
 
 <br />
 
