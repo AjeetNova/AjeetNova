@@ -5,7 +5,8 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=7C9CFF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Ajeet+Vishwakarma;Class+9+Student;Aspiring+Software+Developer;Future+AI+Developer;Exploring+Web+Development;Learning+Programming;Interested+in+Artificial+Intelligence;Turning+Ideas+Into+Projects" alt="Typing introduction: Hi, I'm Ajeet Vishwakarma; Class 9 Student; Aspiring Software Developer; Future AI Developer; Exploring Web Development; Learning Programming; Interested in Artificial Intelligence; Turning Ideas Into Projects" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7C9CFF&center=true&vCenter=true&random=false&width=700&lines=Hi%2C%20I%27m%20Ajeet%20Vishwakarma%3BClass%209%20Student%3BAspiring%20Software%20Developer%3BFuture%20AI%20Developer%3BExploring%20Web%20Development%3BLearning%20Programming%3BInterested%20in%20Artificial%20Intelligence%3BTurning%20Ideas%20Into%20Projects" alt="Typing introduction: Hi, I'm Ajeet Vishwakarma; Class 9 Student; Aspiring Software Developer; Future AI Developer; Exploring Web Development; Learning Programming; Interested in Artificial Intelligence; Turning Ideas Into Projects" />
+<sub>If the animation doesn’t load: Class 9 Student · Aspiring Software Developer · Future AI Developer</sub>
 
 <br />
 
