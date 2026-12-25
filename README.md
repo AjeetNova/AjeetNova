@@ -1,7 +1,16 @@
 <div align="center">
 
 <!-- Replace the accent colors below to personalize the banner. -->
-<img src="https://capsule-render.vercel.app/api?type=venom&height=260&color=0:050816,30:102B68,65:35208C,100:080B16&text=Ajeet%20Vishwakarma&fontColor=F2F5FF&fontSize=44&fontAlignY=40&desc=Curious%20mind.%20Code%20in%20progress.&descAlignY=62&descSize=18&animation=fadeIn" alt="Ajeet Vishwakarma — Curious mind. Code in progress." width="100%" />
+<table width="100%">
+  <tr>
+    <td width="20%" align="center" valign="middle">
+      <img src="https://github.com/AjeetNova.png" width="140" alt="AjeetNova GitHub profile photo" />
+    </td>
+    <td width="80%" align="center" valign="middle">
+      <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,50:111B3A,100:30205D&text=Ajeet%20Vishwakarma&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=Curious%20mind.%20Code%20in%20progress.&descAlignY=62&descSize=17&animation=fadeIn" alt="Ajeet Vishwakarma — Curious mind. Code in progress." width="100%" />
+    </td>
+  </tr>
+</table>
 
 <br />
 
