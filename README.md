@@ -40,7 +40,7 @@ text-decoration:none;
 border-radius:12px;
 letter-spacing:1px;">
 
-            EXPLORE MY PROJECTS
+  EXPLORE MY PROJECTS
 
 </a>
 ## About Me
