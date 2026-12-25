@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Replace the accent colors below to personalize the banner. -->
-<img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:080B16,50:111B3A,100:30205D&text=Ajeet%20Vishwakarma&fontColor=FFFFFF&fontSize=42&fontAlignY=42&desc=Curious%20mind.%20Code%20in%20progress.&descAlignY=65&descSize=17&animation=fadeIn" alt="Ajeet Vishwakarma — Curious mind. Code in progress." width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:080B16,50:111B3A,100:30205D&text=Ajeet%20Vishwakarma&fontColor=FFFFFF&fontSize=42&fontAlignY=40&desc=Curious%20mind.%20Code%20in%20progress.&descAlignY=62&descSize=17&animation=fadeIn" alt="Ajeet Vishwakarma — Curious mind. Code in progress." width="100%" />
 
 <br />
 
@@ -15,6 +15,15 @@
 </a>
 <img src="https://img.shields.io/badge/Based%20in-India-111827?style=for-the-badge&logo=googlemaps&logoColor=7C9CFF" alt="Based in India" />
 <img src="https://img.shields.io/badge/Focus-Learn%20%7C%20Build%20%7C%20Grow-111827?style=for-the-badge&logo=target&logoColor=7C9CFF" alt="Focus: Learn, Build, Grow" />
+
+<br />
+
+<a href="https://github.com/AjeetNova">
+  <img src="https://img.shields.io/github/followers/AjeetNova?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=7C9CFF" alt="Live GitHub follower count" />
+</a>
+<a href="https://github.com/AjeetNova/AjeetNova/stargazers">
+  <img src="https://img.shields.io/github/stars/AjeetNova/AjeetNova?label=Stars&style=for-the-badge&logo=github&logoColor=white&color=9B8CFF" alt="Live stars for the profile repository" />
+</a>
 
 </div>
 
@@ -80,9 +89,11 @@ These cards show live public GitHub data for **AjeetNova**. They’re generated 
 
 <br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AjeetNova&bg_color=080B16&color=C9D1E8&line=7C9CFF&point=9B8CFF&area=true&area_color=30205D&hide_border=true" alt="GitHub contribution graph for AjeetNova" width="95%" />
+<img src="https://ghchart.rshah.org/7C9CFF/AjeetNova" alt="GitHub contribution graph for AjeetNova" width="95%" />
 
 </div>
+
+GitHub has no account-wide public comment counter, so I’ve left comment totals out rather than showing a made-up number.
 
 <br />
 
