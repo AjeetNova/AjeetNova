@@ -65,12 +65,16 @@ I haven’t identified any technologies as mastered yet. I’ll add them here wh
 
 ## Selected Projects
 
-I’m building my project portfolio as I learn. Replace the placeholders below with real repositories and demos when they’re ready.
+Explore my portfolio website, **AjeetNova**, for my original project and the latest work I build.
 
-| Project | What it does | Repository | Live demo |
-| --- | --- | --- | --- |
-| **Project coming soon** | Add a short description of a project you’ve built. | `[Add repository link]` | `[Add demo link, if available]` |
-| **Project coming soon** | Add another project and the problem it helps solve. | `[Add repository link]` | `[Add demo link, if available]` |
+<div>
+  <a href="https://ajeetnova.github.io/username-/">
+    <img src="https://img.shields.io/badge/Explore%20My%20Projects-AjeetNova-30205D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore AjeetNova projects" />
+  </a>
+  <a href="https://github.com/AjeetNova">
+    <img src="https://img.shields.io/badge/GitHub-AjeetNova-111827?style=for-the-badge&logo=github&logoColor=white" alt="Visit the AjeetNova GitHub profile" />
+  </a>
+</div>
 
 <br />
 
