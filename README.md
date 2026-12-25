@@ -28,7 +28,21 @@
 </div>
 
 <br />
+<a href="https://ajeetnova.github.io/username-/"
+target="_blank" rel="noopener noreferrer"
+style="display:inline-block;
+padding:14px 28px;
+background:linear-gradient(90deg,#7c3aed,#2563eb);
+color:#fff;
+font-size:22px;
+font-weight:900;
+text-decoration:none;
+border-radius:12px;
+letter-spacing:1px;">
 
+🚀 EXPLORE MY PROJECTS
+
+</a>
 ## About Me
 
 Hello! I'm **Ajeet Vishwakarma**, a Class 9 student from India with a growing interest in mathematics, coding, web development, and artificial intelligence. I enjoy exploring how technology works, learning new tools, and turning ideas into small projects.
